@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real secrets/connection strings)
+.env
+.env.local
+
+# Build output
+dist/
+build/
+
+# Generated test data
+sample-logs.json
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
